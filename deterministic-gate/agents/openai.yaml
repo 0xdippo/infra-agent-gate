@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deterministic Gate"
+  short_description: "Local-first gate for logs, files, git, and search"
+  default_prompt: "Use $deterministic-gate to run the local deterministic gate before using the LLM for logs, files, JSON transforms, git checks, shell inspection, file inspection, or text search."
